@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Nav from "@/components/Nav";
+import CareerFeedback from "@/components/CareerFeedback";
 import { careers } from "@/lib/careers";
 import { getCareer } from "@/lib/careerDatabase";
 
@@ -49,6 +50,7 @@ export default async function CareerPage({ params }: { params: Promise<{ slug: s
       <div><span className="eyebrow">Keep exploring</span><h2>Compare this path with another career.</h2></div>
       <Link className="button primary" href="/compare">Compare careers →</Link>
     </section>
+    <CareerFeedback slug={slug} />
     <p className="genericCareerNote shell">*Pay and outlook are rounded prototype snapshots for exploration. Confirm current figures and local requirements with BLS, O*NET, licensing boards, and schools before making decisions.</p>
   </main>;
 }

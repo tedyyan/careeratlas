@@ -2782,9 +2782,38 @@ a {
 .genericCareerCta { display: flex; align-items: center; justify-content: space-between; gap: 28px; margin-top: 20px; padding-top: 38px; padding-bottom: 38px; border-top: 1px solid #dfe4e8; border-bottom: 1px solid #dfe4e8; }
 .genericCareerCta h2 { margin: 8px 0 0; }
 .genericCareerNote { padding-top: 20px; padding-bottom: 70px; color: #74808d; font-size: 12px; line-height: 1.5; }
+.careerFeedback { padding-top: 64px; }
+.feedbackHeading { display: flex; align-items: end; justify-content: space-between; gap: 28px; }
+.feedbackHeading h2 { margin: 8px 0 0; font-size: clamp(28px, 4vw, 44px); }
+.feedbackReactions { display: flex; gap: 10px; flex-shrink: 0; }
+.feedbackReactions button { padding: 13px 17px; border: 1px solid #dfe4e8; border-radius: 999px; background: #fff; color: #26384b; cursor: pointer; font: inherit; }
+.feedbackReactions button:hover, .feedbackReactions button.active { border-color: #6556d9; background: #f0edff; }
+.feedbackReactions button:disabled { cursor: wait; opacity: .65; }
+.feedbackReactions b { margin-left: 5px; }
+.commentForm { margin: 28px 0; padding: 22px; border: 1px solid #dfe4e8; border-radius: 20px; background: #f8fafc; }
+.commentForm label { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 10px; font-weight: 700; }
+.commentForm label small { color: #74808d; font-weight: 500; }
+.commentForm textarea { width: 100%; min-height: 110px; resize: vertical; padding: 15px; border: 1px solid #ccd4dc; border-radius: 12px; background: #fff; color: #172940; font: inherit; line-height: 1.5; }
+.commentForm textarea:focus { outline: 3px solid #dcd7ff; border-color: #6556d9; }
+.commentForm > div { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 12px; }
+.commentForm .error { color: #b33535; }
+.commentForm .success { color: #237347; }
+.commentForm button:disabled { opacity: .5; cursor: default; }
+.commentList { max-width: 820px; }
+.commentList h3 { margin: 0 0 12px; font-size: 20px; }
+.commentList h3 span { color: #74808d; font-size: 14px; }
+.commentList article { padding: 18px 0; border-top: 1px solid #e4e8ec; }
+.commentList article > div { display: flex; justify-content: space-between; gap: 16px; }
+.commentList time { color: #74808d; font-size: 12px; }
+.commentList p { margin: 9px 0 0; color: #405063; line-height: 1.6; overflow-wrap: anywhere; }
+.commentEmpty { padding: 22px 0; border-top: 1px solid #e4e8ec; color: #74808d; }
 @media (max-width: 800px) {
   .genericCareerMetrics, .genericCareerBody { grid-template-columns: 1fr; }
   .genericCareerCta { align-items: flex-start; flex-direction: column; }
+  .feedbackHeading { align-items: flex-start; flex-direction: column; }
+  .feedbackReactions { width: 100%; }
+  .feedbackReactions button { flex: 1; }
+  .commentForm label, .commentForm > div { align-items: flex-start; flex-direction: column; }
 }
 @media (max-width: 760px) {
   .educationSection { padding: 24px 18px; margin-bottom: 52px; }
